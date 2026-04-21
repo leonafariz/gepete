@@ -1,0 +1,14 @@
+{
+  "name": "berinama-mvp",
+  "version": "0.1.0",
+  "description": "MVP web app for Berinama beauty marketplace",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
